@@ -130,3 +130,27 @@
 @media(max-width:580px){.expertise-cards{gap:10px}.expertise-card{padding:22px 12px;min-height:196px}.expertise-card h3{font-size:15px}.expertise-card p{font-size:11px}.expertise-icon{width:46px;height:46px;font-size:24px}}
 
 @media(min-width:851px){.head-inner{gap:18px}.nav-links{gap:18px}}@media(min-width:851px) and (max-width:1050px){.head-inner{gap:10px}.nav-links{gap:10px}.nav-links a{font-size:12px}.brand{min-width:175px}.header-cta{padding:8px 10px}}
+
+/* Readability: center public-facing copy while retaining form usability. */
+.hero-desc,.hero-mininote,.section-title p,.subhero p{max-width:760px;margin-inline:auto;text-wrap:pretty}
+.subhero,.section-title,.highlight-grid,.service-card,.step,.pricing-card,.guarantee-band-grid,.guarantee-disclaimer,.faq-grid article,.svc-hero-content,.svc-feature,.contact-aside{text-align:center}
+.section-title h2,.subhero h1,.svc-hero h1,.guarantee-band-grid h2{text-wrap:balance}
+.highlight-grid>div{padding-inline:20px}
+.highlight-grid>div:first-child{padding-left:20px}
+.service-icon,.svc-feature-icon{margin-inline:auto}
+.pricing-grid-two .pricing-card,.svc-pricing .pricing-card{align-items:center}
+.pricing-card p{max-width:390px;margin-inline:auto}
+.pricing-card .pricing-link{align-self:center}
+.svc-hero-actions,.contact-aside-row{justify-content:center}
+.svc-demo{width:100%;margin-inline:auto}
+.contact-aside>p,.faq-grid article p,.service-card p,.svc-feature p,.step p{text-wrap:pretty}
+.contact-aside>p{max-width:600px;margin-inline:auto}
+.form-panel>h2,.form-panel>p{text-align:center}
+/* Keep labels, text fields, checkboxes and input content left aligned. */
+.form-panel,.form-panel input,.form-panel textarea,.form-panel select{text-align:left}
+@media(max-width:580px){
+ .highlight-grid>div:nth-child(odd){padding-left:12px!important}
+ .highlight-grid p{font-size:12px}
+ .service-card p,.step p,.expertise-card p{font-size:12px}
+ .hero-mininote{font-size:12px;line-height:1.8}
+}
